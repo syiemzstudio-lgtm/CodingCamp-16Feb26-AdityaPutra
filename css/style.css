@@ -1,0 +1,141 @@
+/* css/style.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.form-todo {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.form-todo input, .form-todo button, .filter-todo select {
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.form-todo input[type="text"] {
+    flex: 2;
+    min-width: 200px;
+}
+
+.form-todo input[type="date"] {
+    flex: 1;
+    min-width: 150px;
+}
+
+.form-todo button {
+    flex: 0.5;
+    min-width: 80px;
+    background: #667eea;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.form-todo button:hover {
+    background: #764ba2;
+}
+
+.filter-todo {
+    margin-bottom: 20px;
+}
+
+.filter-todo select {
+    width: 100%;
+    background: white;
+    cursor: pointer;
+}
+
+.todo-container ul {
+    list-style: none;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    background: #f9f9f9;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border-left: 4px solid #667eea;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.todo-item.completed {
+    opacity: 0.7;
+    background: #e0e0e0;
+    border-left-color: #4caf50;
+}
+
+.todo-item.completed .task-text {
+    text-decoration: line-through;
+    color: #666;
+}
+
+.todo-item .task-text {
+    flex: 2;
+    min-width: 150px;
+    word-break: break-word;
+}
+
+.todo-item .task-date {
+    flex: 1;
+    min-width: 100px;
+    font-size: 14px;
+    color: #666;
+}
+
+.todo-item button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.todo-item .complete-btn {
+    background: #4caf50;
+    color: white;
+}
+
+.todo-item .delete-btn {
+    background: #f44336;
+    color: white;
+}
+
+.error-message {
+    color: #f44336;
+    font-size: 14px;
+    margin-top: 5px;
+    text-align: center;
+}
